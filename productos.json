@@ -301,18 +301,6 @@
       "category": "Deporte"
     },
     {
-      "id": "1328369043",
-      "title": "Bicicleta Montaña Junior Rockrider 500 Azul",
-      "price": 110.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/vk/__/c10420p1328369043/i6888969523.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/bicicleta-montana-junior-rockrider-500-azul-1328369043",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Deporte"
-    },
-    {
       "id": "1328213389",
       "title": "TV Samsung 43 Crystal UHD",
       "price": 249.0,
@@ -8653,6 +8641,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 721,
-  "actualizado": "2026-12-01T12:31:48"
+  "total": 720,
+  "actualizado": "2026-12-01T13:01:42"
 }
