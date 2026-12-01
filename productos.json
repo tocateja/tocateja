@@ -2449,18 +2449,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1318995620",
-      "title": "Portátil HP OmniBook 3 + Cargador Precintado",
-      "price": 590.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lt/an/__/c10420p1318995620/i6831585901.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-hp-omnibook-3---cargador-precintado-1318995620",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
       "id": "1315194242",
       "title": "Consola Nintendo Switch",
       "price": 119.0,
@@ -8605,6 +8593,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 717,
-  "actualizado": "2026-12-01T16:31:45"
+  "total": 716,
+  "actualizado": "2026-12-01T17:01:46"
 }
