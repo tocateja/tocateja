@@ -1,18 +1,6 @@
 {
   "productos": [
     {
-      "id": "1322448531",
-      "title": "Pokémon Espada (Nintendo Switch)",
-      "price": 24.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lv/cn/__/c10420p1322448531/i6855546323.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/pokemon-espada-nintendo-switch-1322448531",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1101510810",
       "title": "CALIBRE DIGITAL INSIZE 1108-150",
       "price": 19.95,
@@ -8557,6 +8545,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 713,
-  "actualizado": "2026-12-02T11:31:39"
+  "total": 712,
+  "actualizado": "2026-12-02T12:01:39"
 }
