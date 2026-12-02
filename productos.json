@@ -1933,18 +1933,6 @@
       "category": "Electrodomésticos"
     },
     {
-      "id": "1323149451",
-      "title": "Set de 3 Jarrones de Metal",
-      "price": 29.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lv/ro/__/c10420p1323149451/i6859532095.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/set-de-3-jarrones-de-metal-1323149451",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
-    },
-    {
       "id": "1322831585",
       "title": "Acordeón Zero Sette B22 Mussette",
       "price": 1890.0,
@@ -5509,18 +5497,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1307199081",
-      "title": "Piedra del Sol Azteca D'Argenta Plata",
-      "price": 145.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lm/9t/__/c10420p1307199081/i6759714462.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/piedra-del-sol-azteca-d-argenta-plata-1307199081",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Joyería y Complementos"
-    },
-    {
       "id": "1307188779",
       "title": "Samsung Galaxy S23+",
       "price": 375.0,
@@ -8581,6 +8557,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 715,
-  "actualizado": "2026-12-02T11:01:40"
+  "total": 713,
+  "actualizado": "2026-12-02T11:31:39"
 }
