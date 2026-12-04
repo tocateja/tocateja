@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1329020248",
+      "title": "Portátil HP Pavilion 15CS-3002",
+      "price": 345.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lz/9i/__/c10420p1329020248/i6892509991.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/portatil-hp-pavilion-15cs-3002-1329020248",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
       "id": "1331126439",
       "title": "Mario Kart Wii (Nintendo)",
       "price": 9.95,
@@ -47,18 +59,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Herramientas"
-    },
-    {
-      "id": "1329020248",
-      "title": "Portátil HP Pavilion 15CS-3002",
-      "price": 345.0,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/lz/9i/__/c10420p1329020248/i6892509991.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-hp-pavilion-15cs-3002-1329020248",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
     },
     {
       "id": "1321387022",
@@ -8318,5 +8318,5 @@
     }
   ],
   "total": 693,
-  "actualizado": "2026-12-04T19:01:39"
+  "actualizado": "2026-12-04T19:31:40"
 }
