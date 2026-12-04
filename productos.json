@@ -157,18 +157,6 @@
       "category": "TV y Audio"
     },
     {
-      "id": "1328551500",
-      "title": "Reloj Automático Seiko Presage Cocktail",
-      "price": 349.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/zg/__/c10420p1328551500/i6889966727.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/reloj-automatico-seiko-presage-cocktail-1328551500",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Joyería y Complementos"
-    },
-    {
       "id": "1328530926",
       "title": "Reloj Lanscotte Dorado",
       "price": 149.0,
@@ -311,18 +299,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Deporte"
-    },
-    {
-      "id": "1328213389",
-      "title": "TV Samsung 43 Crystal UHD",
-      "price": 249.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/s8/__/c10420p1328213389/i6888149567.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/tv-samsung-43-crystal-uhd-1328213389",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1328196896",
@@ -2663,18 +2639,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1317831135",
-      "title": "Asiento para Bañera",
-      "price": 19.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ls/lp/__/c10420p1317831135/i6824305023.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/asiento-para-banera-1317831135",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1317824952",
@@ -8437,6 +8401,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 703,
-  "actualizado": "2026-12-04T13:01:41"
+  "total": 700,
+  "actualizado": "2026-12-04T13:31:39"
 }
