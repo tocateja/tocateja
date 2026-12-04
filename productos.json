@@ -73,18 +73,6 @@
       "category": "Otros"
     },
     {
-      "id": "1327386809",
-      "title": "Figura Mafex Spiderman N°248",
-      "price": 89.95,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/ly/ai/__/c10420p1327386809/i6883128370.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-mafex-spiderman-n248-1327386809",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Libros, Cómics y Revistas"
-    },
-    {
       "id": "1329073291",
       "title": "iPod Nano 16GB Azul",
       "price": 79.0,
@@ -5209,18 +5197,6 @@
       "category": "Otros"
     },
     {
-      "id": "1240722962",
-      "title": "Casco Motocross Airoh Aviator Amarillo",
-      "price": 165.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ki/oz/__/c10420p1240722962/i6360843344.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/casco-motocross-airoh-aviator-amarillo-1240722962",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Motor"
-    },
-    {
       "id": "1309497521",
       "title": "Pantalón Holgado Mujer Jordan Flight con Hebilla",
       "price": 59.95,
@@ -8485,6 +8461,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 707,
-  "actualizado": "2026-12-04T10:01:41"
+  "total": 705,
+  "actualizado": "2026-12-04T10:31:39"
 }
