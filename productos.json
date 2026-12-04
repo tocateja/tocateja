@@ -4153,18 +4153,6 @@
       "category": "Libros, Cómics y Revistas"
     },
     {
-      "id": "1229435888",
-      "title": "Vinilo Youth Of Today - Can't Close My Eyes",
-      "price": 31.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kb/z2/__/c10420p1229435888/i6285110293.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-youth-of-today-can-t-close-my-eyes-1229435888",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
       "id": "1229079436",
       "title": "Vinilo Suzanne Vega 99.9°F",
       "price": 26.5,
@@ -5732,30 +5720,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/li/xs/__/c10420p1301599639/i6727622717.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/vinilo-fausto-papetti-sax-23a-raccolta-1301599639",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1301598427",
-      "title": "Vinilo Fausto Papetti Sax 22a Raccolta",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/li/xr/__/c10420p1301598427/i6727617570.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-fausto-papetti-sax-22a-raccolta-1301598427",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1301597088",
-      "title": "Vinilo Fausto Papetti 21ª Raccolta",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/li/xq/__/c10420p1301597088/i6727610923.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-fausto-papetti-21-raccolta-1301597088",
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
@@ -8377,6 +8341,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 698,
-  "actualizado": "2026-12-04T17:31:40"
+  "total": 695,
+  "actualizado": "2026-12-04T18:01:40"
 }
