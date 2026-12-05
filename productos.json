@@ -517,18 +517,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1326311230",
-      "title": "Honor Magic 8 Lite",
-      "price": 225.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/ng/__/c10420p1326311230/i6877381145.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/honor-magic-8-lite-1326311230",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1326307541",
       "title": "Tablet Samsung Galaxy Tab A11+",
       "price": 245.0,
@@ -2281,18 +2269,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1320196698",
-      "title": "Caladora Bosch PST 700 E",
-      "price": 36.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lu/0e/__/c10420p1320196698/i6840325300.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/caladora-bosch-pst-700-e-1320196698",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
-    },
-    {
       "id": "1278283999",
       "title": "Protector Parachoques  Rolmovil Precintado",
       "price": 6.5,
@@ -3623,18 +3599,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Electrodomésticos"
-    },
-    {
-      "id": "1256544147",
-      "title": "Lijadora Einhell TE-OS 2520 E A Estrenar",
-      "price": 56.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ks/43/__/c10420p1256544147/i6458978603.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/lijadora-einhell-te-os-2520-e-1256544147",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
     },
     {
       "id": "1226678637",
@@ -8305,6 +8269,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 692,
-  "actualizado": "2026-12-05T08:01:41"
+  "total": 689,
+  "actualizado": "2026-12-05T14:01:40"
 }
