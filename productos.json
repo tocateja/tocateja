@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1317714319",
+      "title": "Guía Pasacables de Nylon 10 metros",
+      "price": 5.5,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/ls/j6/__/c10420p1317714319/i6823645271.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/guia-pasacables-de-nylon-10-metros-1317714319",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1331126439",
       "title": "Mario Kart Wii (Nintendo)",
       "price": 9.95,
@@ -2615,18 +2627,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Antigüedades y Coleccionismo"
-    },
-    {
-      "id": "1317714319",
-      "title": "Guía Pasacables de Nylon 10 metros",
-      "price": 5.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ls/j6/__/c10420p1317714319/i6823645271.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/guia-pasacables-de-nylon-10-metros-1317714319",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1317709561",
@@ -8258,5 +8258,5 @@
     }
   ],
   "total": 688,
-  "actualizado": "2026-12-06T02:01:41"
+  "actualizado": "2026-12-06T08:01:41"
 }
