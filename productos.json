@@ -1,6 +1,54 @@
 {
   "productos": [
     {
+      "id": "1332125674",
+      "title": "Soulcalibur (Dreamcast)",
+      "price": 24.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1332123652",
+      "title": "Headhunter para Sega Dreamcast",
+      "price": 29.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/41/__/c10420p1332123652/i6911422998.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/headhunter-para-sega-dreamcast-1332123652",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332122051",
+      "title": "Trivial Pursuit para Nintendo Wii",
+      "price": 4.5,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/3z/__/c10420p1332122051/i6911416045.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/trivial-pursuit-para-nintendo-wii-1332122051",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332121050",
+      "title": "Michael Jackson: The Experience (Nintendo Wii)",
+      "price": 4.5,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/3z/__/c10420p1332121050/i6911411688.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/michael-jackson-the-experience-nintendo-wii-1332121050",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1328377001",
       "title": "Monitor Gaming Curvo Xiaomi 34",
       "price": 175.0,
@@ -8233,6 +8281,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 686,
-  "actualizado": "2026-12-07T10:31:43"
+  "total": 690,
+  "actualizado": "2026-12-07T11:01:41"
 }
