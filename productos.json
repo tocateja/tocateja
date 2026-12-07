@@ -1,16 +1,28 @@
 {
   "productos": [
     {
-      "id": "1317714319",
-      "title": "Guía Pasacables de Nylon 10 metros",
-      "price": 5.5,
+      "id": "1328377001",
+      "title": "Monitor Gaming Curvo Xiaomi 34",
+      "price": 175.0,
       "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/ls/j6/__/c10420p1317714319/i6823645271.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/guia-pasacables-de-nylon-10-metros-1317714319",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ly/vq/__/c10420p1328377001/i6889012217.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/monitor-gaming-curvo-xiaomi-34-1328377001",
       "location": "Pamplona",
       "condition": "",
-      "category": "Otros"
+      "category": "Móviles y Smartwatches"
+    },
+    {
+      "id": "1328426774",
+      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
+      "price": 460.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
     },
     {
       "id": "1331126439",
@@ -205,18 +217,6 @@
       "category": "Informática"
     },
     {
-      "id": "1328426774",
-      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
-      "price": 460.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
       "id": "1328415166",
       "title": "Altavoces Autoamplificados Wiibo Neo 50",
       "price": 65.0,
@@ -251,18 +251,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Hogar"
-    },
-    {
-      "id": "1328377001",
-      "title": "Monitor Gaming Curvo Xiaomi 34",
-      "price": 175.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/vq/__/c10420p1328377001/i6889012217.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/monitor-gaming-curvo-xiaomi-34-1328377001",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Móviles y Smartwatches"
     },
     {
       "id": "1328071923",
@@ -767,18 +755,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1325398925",
-      "title": "Reloj Pulsera Citizen",
-      "price": 169.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/3w/__/c10420p1325398925/i6872217174.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/reloj-pulsera-citizen-1325398925",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Joyería y Complementos"
     },
     {
       "id": "1325325910",
@@ -8257,6 +8233,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 688,
-  "actualizado": "2026-12-07T10:01:43"
+  "total": 686,
+  "actualizado": "2026-12-07T10:31:43"
 }
