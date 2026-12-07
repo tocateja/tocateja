@@ -1,6 +1,54 @@
 {
   "productos": [
     {
+      "id": "1332132038",
+      "title": "FIFA 22 para PS4 (PlayStation 4)",
+      "price": 4.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/47/__/c10420p1332132038/i6911459959.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/fifa-22-para-ps4-playstation-4-1332132038",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332130710",
+      "title": "Tom Clancy's Rainbow Six Siege PS4",
+      "price": 5.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/46/__/c10420p1332130710/i6911454525.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/tom-clancy-s-rainbow-six-siege-ps4-1332130710",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332129344",
+      "title": "NBA 2K21 (PlayStation 4)",
+      "price": 5.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/45/__/c10420p1332129344/i6911448832.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/nba-2k21-playstation-4-1332129344",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332127390",
+      "title": "Super Mario Galaxy - Nintendo Wii",
+      "price": 14.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/44/__/c10420p1332127390/i6911439178.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/super-mario-galaxy-nintendo-wii-1332127390",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1332125674",
       "title": "Soulcalibur (Dreamcast)",
       "price": 24.95,
@@ -236,18 +284,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/ly/yg/__/c10420p1328503989/i6889705802.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/figura-de-accion-real-madrid-bellingham-5-1328503989",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
-    },
-    {
-      "id": "1328502005",
-      "title": "Figura de Acción Lamine Yamal 10 - FC Barcelona",
-      "price": 18.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/ye/__/c10420p1328502005/i6889693985.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-de-accion-lamine-yamal-10-fc-barcelona-1328502005",
       "location": "Pamplona",
       "condition": "",
       "category": "Hogar"
@@ -8281,6 +8317,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 690,
-  "actualizado": "2026-12-07T11:01:41"
+  "total": 693,
+  "actualizado": "2026-12-07T11:31:39"
 }
