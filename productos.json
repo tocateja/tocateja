@@ -1,6 +1,114 @@
 {
   "productos": [
     {
+      "id": "1299635581",
+      "title": "Vinilo Eros Ramazzotti Todo Historias",
+      "price": 11.5,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/lh/rp/__/c10420p1299635581/i6718278909.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-eros-ramazzotti-todo-historias-1299635581",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1332123652",
+      "title": "Headhunter para Sega Dreamcast",
+      "price": 29.95,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m1/41/__/c10420p1332123652/i6911422998.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/headhunter-para-sega-dreamcast-1332123652",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1275437981",
+      "title": "Funda Teclado Samsung Book Cover Slim Precintado",
+      "price": 89.99,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/l3/d2/__/c10420p1275437981/i6577592341.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/book-cover-keyboard-slim-ai-key-samsung-precintado-1275437981",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
+      "id": "1332272792",
+      "title": "Objeto decorativo Galeón Español",
+      "price": 29.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/78/__/c10420p1332272792/i6912120331.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/objeto-decorativo-galeon-espanol-1332272792",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1332270634",
+      "title": "Nintendo NES Classic Mini",
+      "price": 55.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/76/__/c10420p1332270634/i6912109222.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/nintendo-nes-classic-mini-1332270634",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332266797",
+      "title": "Consola Nintendo Game Boy Color + Coolbricks",
+      "price": 85.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/73/__/c10420p1332266797/i6912089433.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/consola-nintendo-game-boy-color---coolbricks-1332266797",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1332261637",
+      "title": "iPhone 17 Pro 256GB",
+      "price": 945.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/6z/__/c10420p1332261637/i6912066564.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/iphone-17-pro-256gb-1332261637",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Móviles y Smartwatches"
+    },
+    {
+      "id": "1332125674",
+      "title": "Soulcalibur (Dreamcast)",
+      "price": 44.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1332121050",
+      "title": "Michael Jackson: The Experience (Nintendo Wii)",
+      "price": 4.5,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m1/3z/__/c10420p1332121050/i6911411688.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/michael-jackson-the-experience-nintendo-wii-1332121050",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1332132038",
       "title": "FIFA 22 para PS4 (PlayStation 4)",
       "price": 4.0,
@@ -49,30 +157,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1332125674",
-      "title": "Soulcalibur (Dreamcast)",
-      "price": 24.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
-      "id": "1332123652",
-      "title": "Headhunter para Sega Dreamcast",
-      "price": 29.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/41/__/c10420p1332123652/i6911422998.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/headhunter-para-sega-dreamcast-1332123652",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1332122051",
       "title": "Trivial Pursuit para Nintendo Wii",
       "price": 4.5,
@@ -80,18 +164,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/m1/3z/__/c10420p1332122051/i6911416045.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/trivial-pursuit-para-nintendo-wii-1332122051",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
-      "id": "1332121050",
-      "title": "Michael Jackson: The Experience (Nintendo Wii)",
-      "price": 4.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/3z/__/c10420p1332121050/i6911411688.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/michael-jackson-the-experience-nintendo-wii-1332121050",
       "location": "Pamplona",
       "condition": "",
       "category": "Gaming"
@@ -347,18 +419,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Deporte"
-    },
-    {
-      "id": "1328196896",
-      "title": "Guitarra Eléctrica Cort G254",
-      "price": 129.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/rv/__/c10420p1328196896/i6888068615.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/guitarra-electrica-cort-g254-1328196896",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
     },
     {
       "id": "1328183486",
@@ -649,18 +709,6 @@
       "category": "Informática"
     },
     {
-      "id": "1326084943",
-      "title": "Taladro Impacto + Percutor DeWalt",
-      "price": 235.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/il/__/c10420p1326084943/i6876086444.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/taladro-impacto---percutor-dewalt-1326084943",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
-    },
-    {
       "id": "1325997094",
       "title": "iMac 24 pulgadas M3 Apple A2873 2023",
       "price": 790.0,
@@ -695,18 +743,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1325984657",
-      "title": "Martillo Perforador DeWalt",
-      "price": 199.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/gg/__/c10420p1325984657/i6875562912.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/martillo-perforador-dewalt-18v-xr-1325984657",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
     },
     {
       "id": "1325976759",
@@ -755,18 +791,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1325743580",
-      "title": "Motorola Edge 70 Fusion Precintado",
-      "price": 325.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/ba/__/c10420p1325743580/i6874182316.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/motorola-edge-70-fusion-precintado-1325743580",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Móviles y Smartwatches"
     },
     {
       "id": "1325740950",
@@ -1813,18 +1837,6 @@
       "category": "Móviles y Smartwatches"
     },
     {
-      "id": "1275437981",
-      "title": "Funda Teclado Samsung Book Cover Slim Precintado",
-      "price": 89.99,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/l3/d2/__/c10420p1275437981/i6577592341.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/book-cover-keyboard-slim-ai-key-samsung-precintado-1275437981",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
       "id": "1265357555",
       "title": "Figura Alien Queen 38CM Ultra Deluxe",
       "price": 89.0,
@@ -2348,30 +2360,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/l9/bb/__/c10420p1285433962/i6638640783.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/monitor-gaming-asus-43-antireflejos-120hz-1285433962",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
-      "id": "1315194242",
-      "title": "Consola Nintendo Switch",
-      "price": 119.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/16/__/c10420p1315194242/i6808802567.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/consola-nintendo-switch-1315194242",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
-      "id": "1315673620",
-      "title": "Consola Nintendo Switch",
-      "price": 140.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/bg/__/c10420p1315673620/i6811661108.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/consola-nintendo-switch-1315673620",
       "location": "Pamplona",
       "condition": "",
       "category": "Gaming"
@@ -4981,18 +4969,6 @@
       "category": "Informática"
     },
     {
-      "id": "1308665646",
-      "title": "Altavoz Bluetooth Vieta Pro",
-      "price": 41.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ln/58/__/c10420p1308665646/i6778767257.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/altavoz-bluetooth-vieta-pro-1308665646",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
       "id": "1309913534",
       "title": "Baraja Cartas de Tarot Osho Zen",
       "price": 16.95,
@@ -6301,18 +6277,6 @@
       "category": "Música e Instrumentos"
     },
     {
-      "id": "1299635581",
-      "title": "Vinilo Eros Ramazzotti Todo Historias",
-      "price": 11.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lh/rp/__/c10420p1299635581/i6718278909.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-eros-ramazzotti-todo-historias-1299635581",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
       "id": "1299542328",
       "title": "Lente Angular Jessop 72-67mm",
       "price": 15.5,
@@ -6527,30 +6491,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Herramientas"
-    },
-    {
-      "id": "1297433131",
-      "title": "Cámara Exterior Alarm.com V723X",
-      "price": 46.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lg/gh/__/c10420p1297433131/i6707743558.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/camara-exterior-alarm-com-v723x-1297433131",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Foto y Vídeo"
-    },
-    {
-      "id": "1297429277",
-      "title": "Cámara Exterior Alarma.com Precintado",
-      "price": 46.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lg/ge/__/c10420p1297429277/i6707723918.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/camara-exterior-alarma-com-precintado-1297429277",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Foto y Vídeo"
     },
     {
       "id": "1297421240",
@@ -8317,6 +8257,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 693,
-  "actualizado": "2026-12-07T12:01:43"
+  "total": 688,
+  "actualizado": "2026-12-08T19:49:19"
 }
