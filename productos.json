@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1332994120",
+      "title": "Sable de Luz Star Wars Baylan Skoll Hasbro",
+      "price": 79.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/mo/__/c10420p1332994120/i6915568320.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/sable-de-luz-star-wars-baylan-skoll-hasbro-1332994120",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1332969439",
       "title": "Monitor Gaming MSI 27\"",
       "price": 115.0,
@@ -8269,6 +8281,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 689,
-  "actualizado": "2026-12-09T17:31:39"
+  "total": 690,
+  "actualizado": "2026-12-09T18:01:40"
 }
