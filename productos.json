@@ -1,6 +1,42 @@
 {
   "productos": [
     {
+      "id": "1332870817",
+      "title": "Figura colección Busto Alien",
+      "price": 349.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/k1/__/c10420p1332870817/i6914908901.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-busto-alien-coleccion-1332870817",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Libros, Cómics y Revistas"
+    },
+    {
+      "id": "1315915273",
+      "title": "Jaula para Conejos o Mascotas",
+      "price": 59.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lr/gm/__/c10420p1315915273/i6813094969.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/jaula-para-conejos-o-mascotas-1315915273",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1328388311",
+      "title": "Silla Eléctrica Plegable APEX i-Discover 2",
+      "price": 999.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ly/vy/__/c10420p1328388311/i6889073226.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/silla-electrica-plegable-apex-i-discover-2-1328388311",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
       "id": "1328426774",
       "title": "Portátil Lenovo ThinkPad T14 Gen 4",
       "price": 460.0,
@@ -47,18 +83,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1332870817",
-      "title": "Figura colección Busto Alien",
-      "price": 349.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/k1/__/c10420p1332870817/i6914908901.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-busto-alien-coleccion-1332870817",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Libros, Cómics y Revistas"
     },
     {
       "id": "1326294951",
@@ -467,18 +491,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1328388311",
-      "title": "Silla Eléctrica Plegable APEX i-Discover 2",
-      "price": 999.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/vy/__/c10420p1328388311/i6889073226.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/silla-electrica-plegable-apex-i-discover-2-1328388311",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1328071923",
@@ -3056,18 +3068,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lr/gt/__/c10420p1315924069/i6813144485.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/limpiador-de-superficies-duro-1315924069",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
-      "id": "1315915273",
-      "title": "Jaula para Conejos o Mascotas",
-      "price": 59.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/gm/__/c10420p1315915273/i6813094969.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/jaula-para-conejos-o-mascotas-1315915273",
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
@@ -8270,5 +8270,5 @@
     }
   ],
   "total": 689,
-  "actualizado": "2026-12-09T13:01:38"
+  "actualizado": "2026-12-09T13:31:38"
 }
