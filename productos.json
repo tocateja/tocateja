@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1328426774",
+      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
+      "price": 460.0,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
       "id": "1332889364",
       "title": "Figura Colección Star Wars Obi-Wan Kenobi",
       "price": 349.0,
@@ -47,18 +59,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Libros, Cómics y Revistas"
-    },
-    {
-      "id": "1328426774",
-      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
-      "price": 460.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
     },
     {
       "id": "1326294951",
@@ -6493,18 +6493,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1297834466",
-      "title": "Ring Fit Adventure Nintendo Switch",
-      "price": 9.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lg/p3/__/c10420p1297834466/i6709723740.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/ring-fit-adventure-nintendo-switch-1297834466",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1297478418",
       "title": "Tensiómetro de mano Analógico Corysan",
       "price": 31.5,
@@ -8281,6 +8269,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 690,
-  "actualizado": "2026-12-09T12:31:39"
+  "total": 689,
+  "actualizado": "2026-12-09T13:01:38"
 }
