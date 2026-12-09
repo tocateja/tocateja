@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1328426774",
+      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
+      "price": 460.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
       "id": "1299635581",
       "title": "Vinilo Eros Ramazzotti Todo Historias",
       "price": 11.5,
@@ -179,18 +191,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Móviles y Smartwatches"
-    },
-    {
-      "id": "1328426774",
-      "title": "Portátil Lenovo ThinkPad T14 Gen 4",
-      "price": 460.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/ws/__/c10420p1328426774/i6889281731.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-lenovo-thinkpad-t14-gen-4-1328426774",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
     },
     {
       "id": "1331126439",
@@ -8258,5 +8258,5 @@
     }
   ],
   "total": 688,
-  "actualizado": "2026-12-09T10:01:38"
+  "actualizado": "2026-12-09T10:31:38"
 }
