@@ -1,6 +1,42 @@
 {
   "productos": [
     {
+      "id": "1332889364",
+      "title": "Figura Colección Star Wars Obi-Wan Kenobi",
+      "price": 349.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kg/__/c10420p1332889364/i6915009821.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccion-star-wars-obi-wan-kenobi-1332889364",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1332884762",
+      "title": "Figura Coleccionable Princesa Leia Star Wars",
+      "price": 599.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kc/__/c10420p1332884762/i6914984248.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccionable-princesa-leia-star-wars-1332884762",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1332880711",
+      "title": "Altavoz Bluetooth Marshall Emberton II",
+      "price": 84.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/k9/__/c10420p1332880711/i6914962768.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/altavoz-bluetooth-marshall-emberton-ii-1332880711",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
       "id": "1332870817",
       "title": "Figura colección Busto Alien",
       "price": 349.0,
@@ -6793,18 +6829,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1294935512",
-      "title": "Vigilabebés Babytime Color",
-      "price": 79.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/le/yy/__/c10420p1294935512/i6696162807.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vigilabebes-babytime-color-1294935512",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1294932214",
       "title": "Calendario Maya Con Figura",
       "price": 139.0,
@@ -8257,6 +8281,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 688,
-  "actualizado": "2026-12-09T12:01:38"
+  "total": 690,
+  "actualizado": "2026-12-09T12:31:39"
 }
