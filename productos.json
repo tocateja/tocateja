@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1333249116",
+      "title": "Mario Kart World - Nintendo Switch 2 Precintado",
+      "price": 65.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/s5/__/c10420p1333249116/i6917247556.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/mario-kart-world-nintendo-switch-2-precintado-1333249116",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1333233455",
       "title": "Subwoofer Activo Yamaha",
       "price": 55.0,
@@ -8293,6 +8305,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 691,
-  "actualizado": "2026-12-10T13:01:41"
+  "total": 692,
+  "actualizado": "2026-12-10T13:31:41"
 }
