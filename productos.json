@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1333233455",
+      "title": "Subwoofer Activo Yamaha",
+      "price": 55.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/rt/__/c10420p1333233455/i6917139137.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/subwoofer-activo-yamaha-1333233455",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
       "id": "1333227306",
       "title": "Ratón Inalámbrico Logi Lift",
       "price": 29.0,
@@ -3601,18 +3613,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1288398922",
-      "title": "FC 24 Nintendo Switch",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lb/2u/__/c10420p1288398922/i6660062953.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/fc-24-nintendo-switch-1288398922",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1288393671",
       "title": "Mario Strikers Battle League Nintendo switch",
       "price": 37.5,
@@ -5099,18 +5099,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Joyería y Complementos"
-    },
-    {
-      "id": "1255376795",
-      "title": "Cuadro Creazioni Artistiche",
-      "price": 13.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kr/f2/__/c10420p1255376795/i6452595187.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/mini-cuadro-creaciones-artisticas-1255376795",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1309512946",
@@ -8305,6 +8293,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 692,
-  "actualizado": "2026-12-10T12:31:40"
+  "total": 691,
+  "actualizado": "2026-12-10T13:01:41"
 }
