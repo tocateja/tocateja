@@ -1,6 +1,54 @@
 {
   "productos": [
     {
+      "id": "1333227306",
+      "title": "Ratón Inalámbrico Logi Lift",
+      "price": 29.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/ro/__/c10420p1333227306/i6917087280.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/raton-inalambrico-logitech-lift-1333227306",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
+      "id": "1259789459",
+      "title": "Fotocopiadora Kyocera TASKalfa 3051ci",
+      "price": 799.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ku/1n/__/c10420p1259789459/i6481566266.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/fotocopiadora-kyocera-taskalfa-3051ci-1259789459",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1321189038",
+      "title": "Ordenador Sobremesa HP Omnidesk Desktop M02-031NS",
+      "price": 699.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lu/ln/__/c10420p1321189038/i6848283470.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/ordenador-sobremesa-hp-omnidesk-desktop-m02-031ns-1321189038",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
+      "id": "1325997094",
+      "title": "iMac 24 pulgadas M3 Apple A2873 2023",
+      "price": 790.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lx/gp/__/c10420p1325997094/i6875630122.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/imac-24-pulgadas-m3-apple-a2873-2023-1325997094",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
       "id": "1333202800",
       "title": "Ordenador Sobremesa HP Victus 15L",
       "price": 899.0,
@@ -824,18 +872,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lx/ms/__/c10420p1326279786/i6877210187.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/mesa-de-black-jack-jack-daniel-s-1326279786",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
-      "id": "1325997094",
-      "title": "iMac 24 pulgadas M3 Apple A2873 2023",
-      "price": 790.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/gp/__/c10420p1325997094/i6875630122.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/imac-24-pulgadas-m3-apple-a2873-2023-1325997094",
       "location": "Pamplona",
       "condition": "",
       "category": "Informática"
@@ -1777,18 +1813,6 @@
       "category": "Electrodomésticos"
     },
     {
-      "id": "1259789459",
-      "title": "Fotocopiadora Kyocera TASKalfa 3051ci",
-      "price": 899.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ku/1n/__/c10420p1259789459/i6481566266.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/fotocopiadora-kyocera-taskalfa-3051ci-1259789459",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1276982134",
       "title": "Apple Watch Series 10 46MM GPS+ Cell",
       "price": 224.95,
@@ -2351,18 +2375,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1321189038",
-      "title": "Ordenador Sobremesa HP Omnidesk Desktop M02-031NS",
-      "price": 699.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lu/ln/__/c10420p1321189038/i6848283470.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/ordenador-sobremesa-hp-omnidesk-desktop-m02-031ns-1321189038",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
     },
     {
       "id": "1258220512",
@@ -8293,6 +8305,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 691,
-  "actualizado": "2026-12-10T12:01:41"
+  "total": 692,
+  "actualizado": "2026-12-10T12:31:40"
 }
