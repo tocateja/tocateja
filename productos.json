@@ -13,6 +13,18 @@
       "category": "Informática"
     },
     {
+      "id": "1333215413",
+      "title": "Teclado inalámbrico Logi K950",
+      "price": 49.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/rf/__/c10420p1333215413/i6916997377.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/teclado-inalambrico-logi-k950-1333215413",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Informática"
+    },
+    {
       "id": "1333198221",
       "title": "Cinta Andadora Treadmill",
       "price": 95.0,
@@ -8281,6 +8293,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 690,
-  "actualizado": "2026-12-10T11:31:39"
+  "total": 691,
+  "actualizado": "2026-12-10T12:01:41"
 }
