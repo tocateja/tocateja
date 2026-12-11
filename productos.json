@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1302900597",
+      "title": "Dino Crisis PS1 (PlayStation 1)",
+      "price": 74.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lj/po/__/c10420p1302900597/i6736329032.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/dino-crisis-ps1-playstation-1-1302900597",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1333249116",
       "title": "Mario Kart World - Nintendo Switch 2 Precintado",
       "price": 65.0,
@@ -5605,18 +5617,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1302900597",
-      "title": "Dino Crisis PS1 (PlayStation 1)",
-      "price": 100.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lj/po/__/c10420p1302900597/i6736329032.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/dino-crisis-ps1-playstation-1-1302900597",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1302896026",
       "title": "Ace Combat 3 Electrosphere PS1",
       "price": 21.5,
@@ -8270,5 +8270,5 @@
     }
   ],
   "total": 689,
-  "actualizado": "2026-12-11T17:31:37"
+  "actualizado": "2026-12-11T18:01:39"
 }
