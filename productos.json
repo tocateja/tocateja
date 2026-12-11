@@ -1,6 +1,30 @@
 {
   "productos": [
     {
+      "id": "1333541789",
+      "title": "Fifa 22 ps5",
+      "price": 6.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/yf/__/c10420p1333541789/i6919132659.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/fifa-22-ps5-1333541789",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1333539637",
+      "title": "The adventures of elliot Nintendo switch 2",
+      "price": 49.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/yd/__/c10420p1333539637/i6919120198.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/the-adventures-of-elliot-nintendo-switch-2-1333539637",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1333533060",
       "title": "Monitor Benq 28\" 4K UHD",
       "price": 195.0,
@@ -8281,6 +8305,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 690,
-  "actualizado": "2026-12-11T11:31:40"
+  "total": 692,
+  "actualizado": "2026-12-11T12:01:41"
 }
