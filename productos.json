@@ -589,18 +589,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1328725505",
-      "title": "Afinador Cromático Korg CA-30",
-      "price": 9.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lz/37/__/c10420p1328725505/i6890979353.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/afinador-cromatico-korg-ca-30-1328725505",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1299545524",
       "title": "Auriculares Bluetooth Bose",
       "price": 74.0,
@@ -992,18 +980,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lx/ga/__/c10420p1325976759/i6875520269.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/guitarra-electroacustica-jose-torres-1325976759",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1325971391",
-      "title": "Guitarra Clásica Alhambra",
-      "price": 460.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/g6/__/c10420p1325971391/i6875494305.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/guitarra-clasica-alhambra-1325971391",
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
@@ -6709,18 +6685,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1219618959",
-      "title": "Buzz Hollywood PS2",
-      "price": 2.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k6/4o/__/c10420p1219618959/i6222032871.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/buzz-hollywood-ps2-1219618959",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1219612288",
       "title": "Eye Toy Play 3 PS2",
       "price": 2.5,
@@ -8281,6 +8245,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 690,
-  "actualizado": "2026-12-11T10:01:40"
+  "total": 687,
+  "actualizado": "2026-12-11T10:31:40"
 }
