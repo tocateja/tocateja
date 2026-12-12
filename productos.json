@@ -529,18 +529,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1329020248",
-      "title": "Portátil HP Pavilion 15CS-3002",
-      "price": 345.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lz/9i/__/c10420p1329020248/i6892509991.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/portatil-hp-pavilion-15cs-3002-1329020248",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
       "id": "1323860464",
       "title": "Piratas del Caribe: En el fin del mundo Wii",
       "price": 3.5,
@@ -5065,18 +5053,6 @@
       "category": "Otros"
     },
     {
-      "id": "1302810375",
-      "title": "Consola Nintendo switch 2",
-      "price": 395.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lj/nq/__/c10420p1302810375/i6735845178.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/consola-nintendo-switch-2-1302810375",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "970868662",
       "title": "Dispensador de Papel Higiénico Star Line",
       "price": 5.5,
@@ -8233,6 +8209,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 686,
-  "actualizado": "2026-12-12T08:01:39"
+  "total": 684,
+  "actualizado": "2026-12-12T14:01:38"
 }
