@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1302321791",
+      "title": "Samsung Galaxy Watch 6 Precintado",
+      "price": 119.0,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/lj/d9/__/c10420p1302321791/i6731115197.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/samsung-galaxy-watch-6-precintado-1302321791",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Móviles y Smartwatches"
+    },
+    {
       "id": "1302900597",
       "title": "Dino Crisis PS1 (PlayStation 1)",
       "price": 74.95,
@@ -5641,18 +5653,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1302321791",
-      "title": "Samsung Galaxy Watch 6 Precintado",
-      "price": 119.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lj/d9/__/c10420p1302321791/i6731115197.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/samsung-galaxy-watch-6-precintado-1302321791",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Móviles y Smartwatches"
-    },
-    {
       "id": "1276940473",
       "title": "Samsung Galaxy Watch4 Classic Negro/Amarillo",
       "price": 84.95,
@@ -8234,5 +8234,5 @@
     }
   ],
   "total": 686,
-  "actualizado": "2026-12-11T20:01:37"
+  "actualizado": "2026-12-12T02:01:38"
 }
