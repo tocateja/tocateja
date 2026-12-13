@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1101510810",
+      "title": "CALIBRE DIGITAL INSIZE 1108-150",
+      "price": 19.95,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/i7/t7/__/c10420p1101510810/i5411431117.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/calibre-digital-insize-1108-150-1101510810",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Herramientas"
+    },
+    {
       "id": "1290731251",
       "title": "Nintendo Switch Oled A estrenar",
       "price": 275.0,
@@ -563,18 +575,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Deporte"
-    },
-    {
-      "id": "1101510810",
-      "title": "CALIBRE DIGITAL INSIZE 1108-150",
-      "price": 19.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/i7/t7/__/c10420p1101510810/i5411431117.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/calibre-digital-insize-1108-150-1101510810",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
     },
     {
       "id": "1321387022",
@@ -8210,5 +8210,5 @@
     }
   ],
   "total": 684,
-  "actualizado": "2026-12-13T02:01:38"
+  "actualizado": "2026-12-13T08:01:42"
 }
