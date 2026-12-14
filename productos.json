@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1334517933",
+      "title": "Casco Integral Moto 130R",
+      "price": 69.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m2/jc/__/c10420p1334517933/i6924487621.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/casco-integral-moto-130r-1334517933",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Libros, Cómics y Revistas"
+    },
+    {
       "id": "1301648714",
       "title": "Ratchet & Clank Trilogy PS Vita",
       "price": 26.5,
@@ -3863,18 +3875,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1277514857",
-      "title": "Tales of Vesperia Definitive Edition Xbox One",
-      "price": 13.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/l4/lk/__/c10420p1277514857/i6589315948.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/tales-of-vesperia-definitive-edition-xbox-one-1277514857",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
     },
     {
       "id": "1277489107",
@@ -8126,5 +8126,5 @@
     }
   ],
   "total": 677,
-  "actualizado": "2026-12-14T12:01:34"
+  "actualizado": "2026-12-14T12:31:34"
 }
