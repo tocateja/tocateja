@@ -277,18 +277,6 @@
       "category": "Joyería y Complementos"
     },
     {
-      "id": "1332270634",
-      "title": "Nintendo NES Classic Mini",
-      "price": 55.0,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/m1/76/__/c10420p1332270634/i6912109222.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/nintendo-nes-classic-mini-1332270634",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1333233455",
       "title": "Subwoofer Activo Yamaha",
       "price": 55.0,
@@ -8149,6 +8137,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 679,
-  "actualizado": "2026-12-14T18:01:33"
+  "total": 678,
+  "actualizado": "2026-12-14T18:31:33"
 }
