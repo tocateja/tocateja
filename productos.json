@@ -1,6 +1,42 @@
 {
   "productos": [
     {
+      "id": "1334978442",
+      "title": "Micrómetro de exteriores digital Holex",
+      "price": 135.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m2/t7/__/c10420p1334978442/i6927191606.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/micrometro-de-exteriores-digital-holex-1334978442",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1322815070",
+      "title": "Micrófono Duo Hollyland Lark S1",
+      "price": 69.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lv/ki/__/c10420p1322815070/i6857523975.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/microfono-duo-hollyland-lark-s1-1322815070",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1334974793",
+      "title": "Micrófonos Inalámbricos Hollyland Lark M2",
+      "price": 59.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m2/t5/__/c10420p1334974793/i6927172437.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/microfonos-inalambricos-hollyland-lark-m2-1334974793",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1334969124",
       "title": "Moldeador de pelo Dyson Airwrap",
       "price": 199.0,
@@ -2144,18 +2180,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lv/l4/__/c10420p1322843464/i6857696266.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/picadora-ralladora-multiusos-sigma-1322843464",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
-      "id": "1322815070",
-      "title": "Micrófono Duo Hollyland Lark S1",
-      "price": 69.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lv/ki/__/c10420p1322815070/i6857523975.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/microfono-duo-hollyland-lark-s1-1322815070",
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
@@ -8125,6 +8149,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 677,
-  "actualizado": "2026-12-15T18:01:34"
+  "total": 679,
+  "actualizado": "2026-12-15T18:31:35"
 }
