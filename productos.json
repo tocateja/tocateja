@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1334969124",
+      "title": "Moldeador de pelo Dyson Airwrap",
+      "price": 199.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m2/t0/__/c10420p1334969124/i6927139601.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/moldeador-de-pelo-dyson-airwrap-1334969124",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1334959745",
       "title": "Barra 4 cabezas móviles Cameo Hydrabeam 400 RGBW",
       "price": 275.0,
@@ -4945,18 +4957,6 @@
       "category": "Móviles y Smartwatches"
     },
     {
-      "id": "1312622975",
-      "title": "Cartas Tarot El Tarot Moderno",
-      "price": 10.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lp/i2/__/c10420p1312622975/i6794284193.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/cartas-tarot-el-tarot-moderno-1312622975",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1310767189",
       "title": "Samsung Galaxy S25",
       "price": 440.0,
@@ -8126,5 +8126,5 @@
     }
   ],
   "total": 677,
-  "actualizado": "2026-12-15T17:31:34"
+  "actualizado": "2026-12-15T18:01:34"
 }
