@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1335169856",
+      "title": "Altavoz Bluetooth JBL Xtreme 5",
+      "price": 225.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m2/xb/__/c10420p1335169856/i6928306601.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/altavoz-bluetooth-jbl-xtreme-5-1335169856",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
       "id": "1332125674",
       "title": "Soulcalibur (Dreamcast)",
       "price": 44.95,
@@ -3745,18 +3757,6 @@
       "category": "Música e Instrumentos"
     },
     {
-      "id": "1196578886",
-      "title": "Vinilo Michel Haydn Trois Concertos",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/js/eu/__/c10420p1196578886/i6054201504.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-michel-haydn-trois-concertos-1196578886",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
       "id": "1285870481",
       "title": "Cómic Rocketeer Aventuras",
       "price": 13.5,
@@ -7441,30 +7441,6 @@
       "category": "Música e Instrumentos"
     },
     {
-      "id": "1223373953",
-      "title": "Vinilo Johannes Brahms Variaciones Piano",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/d5/__/c10420p1223373953/i6243249069.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-johannes-brahms-variaciones-piano-1223373953",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1223372606",
-      "title": "Vinilo Vivaldi, Carulli, Giuliani",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/d4/__/c10420p1223372606/i6243241635.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-vivaldi-carulli-giuliani-1223372606",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
       "id": "1227647709",
       "title": "Tigre & Dragón La caída de la secta blanca",
       "price": 5.0,
@@ -7475,66 +7451,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Libros, Cómics y Revistas"
-    },
-    {
-      "id": "1223398323",
-      "title": "Vinilo Mozart - Karl Böhm - Sinfonías 19 y 20",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/do/__/c10420p1223398323/i6243369249.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-mozart-karl-bohm-sinfonias-19-y-20-1223398323",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1223379333",
-      "title": "Vinilo G.F. Händel Overtures",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/d9/__/c10420p1223379333/i6243279142.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-g-f-handel-overtures-1223379333",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1223370573",
-      "title": "Vinilo Antonio Vivaldi Concerti con Organo",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/d2/__/c10420p1223370573/i6243229943.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-antonio-vivaldi-concerti-con-organo-1223370573",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1223395297",
-      "title": "Vinilo Mozart - Sinfonías 33 y 34 - Karl Böhm",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/dl/__/c10420p1223395297/i6243354050.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-mozart-sinfonias-33-y-34-karl-bohm-1223395297",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1223375945",
-      "title": "Vinilo Concierto de Aranjuez - Rodrigo",
-      "price": 4.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k8/d6/__/c10420p1223375945/i6243260272.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-concierto-de-aranjuez-rodrigo-1223375945",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
     },
     {
       "id": "1219411507",
@@ -7580,18 +7496,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/k1/ie/__/c10420p1211861428/i6172618584.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/vinilo-neil-diamond-jonathan-livingston-seagull-1211861428",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1211835198",
-      "title": "Vinilo Verdi: Oberturas y Preludios",
-      "price": 4.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k1/hu/__/c10420p1211835198/i6172369589.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-verdi-oberturas-y-preludios-1211835198",
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
@@ -8149,6 +8053,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 679,
-  "actualizado": "2026-12-16T11:01:35"
+  "total": 671,
+  "actualizado": "2026-12-16T11:31:35"
 }
