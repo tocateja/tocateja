@@ -1,6 +1,54 @@
 {
   "productos": [
     {
+      "id": "1332870817",
+      "title": "Figura colección Busto Alien",
+      "price": 349.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/k1/__/c10420p1332870817/i6914908901.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-busto-alien-coleccion-1332870817",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Libros, Cómics y Revistas"
+    },
+    {
+      "id": "1332889364",
+      "title": "Figura Colección Star Wars Obi-Wan Kenobi",
+      "price": 349.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kg/__/c10420p1332889364/i6915009821.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccion-star-wars-obi-wan-kenobi-1332889364",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1332884762",
+      "title": "Figura Coleccionable Princesa Leia Star Wars",
+      "price": 599.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kc/__/c10420p1332884762/i6914984248.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccionable-princesa-leia-star-wars-1332884762",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1318519930",
+      "title": "Taladro + Herramientas Ferrestock Precintado",
+      "price": 49.99,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lt/0g/__/c10420p1318519930/i6828561119.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/taladro---herramientas-ferrestock-precintado-1318519930",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Herramientas"
+    },
+    {
       "id": "1200153750",
       "title": "Carrito Bici Niñ@ XLC",
       "price": 149.0,
@@ -11,18 +59,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1318519930",
-      "title": "Taladro + Herramientas Ferrestock Precintado",
-      "price": 51.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lt/0g/__/c10420p1318519930/i6828561119.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/taladro---herramientas-ferrestock-precintado-1318519930",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
     },
     {
       "id": "1335174804",
@@ -565,18 +601,6 @@
       "category": "Otros"
     },
     {
-      "id": "1332870817",
-      "title": "Figura colección Busto Alien",
-      "price": 349.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/k1/__/c10420p1332870817/i6914908901.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-busto-alien-coleccion-1332870817",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Libros, Cómics y Revistas"
-    },
-    {
       "id": "1315915273",
       "title": "Jaula para Conejos o Mascotas",
       "price": 59.95,
@@ -611,30 +635,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Informática"
-    },
-    {
-      "id": "1332889364",
-      "title": "Figura Colección Star Wars Obi-Wan Kenobi",
-      "price": 349.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/kg/__/c10420p1332889364/i6915009821.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-coleccion-star-wars-obi-wan-kenobi-1332889364",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
-    },
-    {
-      "id": "1332884762",
-      "title": "Figura Coleccionable Princesa Leia Star Wars",
-      "price": 599.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/kc/__/c10420p1332884762/i6914984248.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-coleccionable-princesa-leia-star-wars-1332884762",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1332880711",
@@ -8054,5 +8054,5 @@
     }
   ],
   "total": 671,
-  "actualizado": "2026-12-16T13:31:36"
+  "actualizado": "2026-12-16T14:01:35"
 }
