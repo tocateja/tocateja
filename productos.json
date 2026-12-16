@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1335318604",
+      "title": "Medidor Láser Leica DISTO D5",
+      "price": 390.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m3/0i/__/c10420p1335318604/i6929152210.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/medidor-laser-leica-disto-d5-1335318604",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Herramientas"
+    },
+    {
       "id": "1332870817",
       "title": "Figura colección Busto Alien",
       "price": 349.0,
@@ -491,18 +503,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Joyería y Complementos"
-    },
-    {
-      "id": "1333233455",
-      "title": "Subwoofer Activo Yamaha",
-      "price": 55.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/rt/__/c10420p1333233455/i6917139137.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/subwoofer-activo-yamaha-1333233455",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
     },
     {
       "id": "1333227306",
@@ -8006,5 +8006,5 @@
     }
   ],
   "total": 667,
-  "actualizado": "2026-12-16T18:01:34"
+  "actualizado": "2026-12-16T18:31:35"
 }
