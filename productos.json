@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1332125674",
+      "title": "Soulcalibur (Dreamcast)",
+      "price": 44.95,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1302900597",
       "title": "Dino Crisis PS1 (PlayStation 1)",
       "price": 74.95,
@@ -647,18 +659,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Gaming"
-    },
-    {
-      "id": "1332125674",
-      "title": "Soulcalibur (Dreamcast)",
-      "price": 44.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1332121050",
@@ -8150,5 +8150,5 @@
     }
   ],
   "total": 679,
-  "actualizado": "2026-12-16T10:31:34"
+  "actualizado": "2026-12-16T11:01:35"
 }
