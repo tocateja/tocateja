@@ -4225,18 +4225,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1273239632",
-      "title": "Secador de manos LOSDI A estrenar",
-      "price": 20.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/l2/1x/__/c10420p1273239632/i6567613795.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/secador-de-manos-losdi-1273239632",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1286485257",
       "title": "Vinilo Depeche Mode - Personal Jesus",
       "price": 19.5,
@@ -4463,18 +4451,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Herramientas"
-    },
-    {
-      "id": "1295474836",
-      "title": "Vinilo Whitney Houston I Will Always Love You",
-      "price": 16.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lf/ai/__/c10420p1295474836/i6698610361.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/vinilo-whitney-houston-i-will-always-love-you-1295474836",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Música e Instrumentos"
     },
     {
       "id": "1262730521",
@@ -7921,6 +7897,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 660,
-  "actualizado": "2026-12-17T12:31:32"
+  "total": 658,
+  "actualizado": "2026-12-17T13:01:31"
 }
