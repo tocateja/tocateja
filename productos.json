@@ -5,7 +5,7 @@
       "title": "Handpan de 12 notas",
       "price": 119.95,
       "currency": "EUR",
-      "status": "reserved",
+      "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/m2/sp/__/c10420p1334954825/i6927059866.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/handpan-de-12-notas-1334954825",
       "location": "Pamplona",
@@ -7982,5 +7982,5 @@
     }
   ],
   "total": 665,
-  "actualizado": "2026-12-17T08:01:39"
+  "actualizado": "2026-12-17T10:01:31"
 }
