@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1335934738",
+      "title": "Micrófono Logitech USB Multipatrón",
+      "price": 75.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m3/dp/__/c10420p1335934738/i6932774615.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/microfono-logitech-usb-multipatron-1335934738",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1335929641",
       "title": "Calculadora Eléctrica sobremesa Olivetti Logos 692",
       "price": 44.95,
@@ -7873,6 +7885,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 656,
-  "actualizado": "2026-12-18T17:31:33"
+  "total": 657,
+  "actualizado": "2026-12-18T18:01:31"
 }
