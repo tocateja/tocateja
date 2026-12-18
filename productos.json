@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1335920455",
+      "title": "Taladro Percutor Makita Brushless 40V",
+      "price": 345.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m3/de/__/c10420p1335920455/i6932697627.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/taladro-percutor-makita-brushless-40v-1335920455",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Herramientas"
+    },
+    {
       "id": "1334954825",
       "title": "Handpan de 12 notas",
       "price": 119.95,
@@ -7849,6 +7861,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 654,
-  "actualizado": "2026-12-18T16:31:31"
+  "total": 655,
+  "actualizado": "2026-12-18T17:01:33"
 }
