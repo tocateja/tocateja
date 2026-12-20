@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1230178247",
+      "title": "Programa Fiestas San Fermín 2025 Pamplona",
+      "price": 2.5,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/kc/ez/__/c10420p1230178247/i6290644009.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/programa-fiestas-san-fermin-2025-pamplona-1230178247",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Antigüedades y Coleccionismo"
+    },
+    {
       "id": "1166584224",
       "title": "Comic Saga Marvel El reinado del Diablo Compendio",
       "price": 8.95,
@@ -3769,18 +3781,6 @@
       "category": "Otros"
     },
     {
-      "id": "1315714475",
-      "title": "Baliza DGT 3.0 Osram",
-      "price": 26.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/cb/__/c10420p1315714475/i6811896309.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/baliza-dgt-3-0-osram-1315714475",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1315711689",
       "title": "Enrollacables Solera 10 metros A estrenar",
       "price": 31.5,
@@ -7021,18 +7021,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1230178247",
-      "title": "Programa Fiestas San Fermín 2025 Pamplona",
-      "price": 2.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kc/ez/__/c10420p1230178247/i6290644009.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/programa-fiestas-san-fermin-2025-pamplona-1230178247",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Antigüedades y Coleccionismo"
-    },
-    {
       "id": "1116604222",
       "title": "PROGRAMA FIESTAS SAN FERMIN 1987",
       "price": 6.5,
@@ -7813,6 +7801,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 651,
-  "actualizado": "2026-12-20T14:01:32"
+  "total": 650,
+  "actualizado": "2026-12-20T20:01:40"
 }
