@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1336821987",
+      "title": "Figura pareja enamorada de Bronce",
+      "price": 59.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m3/wq/__/c10420p1336821987/i6937324218.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-pareja-enamorada-de-bronce-1336821987",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
       "id": "1307075904",
       "title": "Silla regulable para inodoro Etac",
       "price": 59.95,
@@ -7825,6 +7837,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 652,
-  "actualizado": "2026-12-21T16:31:34"
+  "total": 653,
+  "actualizado": "2026-12-21T17:01:39"
 }
