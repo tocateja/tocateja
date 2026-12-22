@@ -2089,18 +2089,6 @@
       "category": "Otros"
     },
     {
-      "id": "1253367552",
-      "title": "Adaptador Taladro Pladur Connex SD2",
-      "price": 19.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kq/80/__/c10420p1253367552/i6440973674.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/adaptador-taladro-pladur-connex-sd2-1253367552",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
-    },
-    {
       "id": "1110418440",
       "title": "INSTRUMENTO MUSICAL",
       "price": 12.95,
@@ -5245,18 +5233,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1161461901",
-      "title": "Medidor láser Metabo LD 60",
-      "price": 33.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/j7/i5/__/c10420p1161461901/i5853578142.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/medidor-laser-metabo-ld-60-1161461901",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Herramientas"
-    },
-    {
       "id": "1313320791",
       "title": "Cargador Rápido 20V Parkside Precintado",
       "price": 13.5,
@@ -7885,6 +7861,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 657,
-  "actualizado": "2026-12-22T11:01:33"
+  "total": 655,
+  "actualizado": "2026-12-22T11:31:32"
 }
