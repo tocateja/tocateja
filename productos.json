@@ -1309,18 +1309,6 @@
       "category": "Herramientas"
     },
     {
-      "id": "1332125674",
-      "title": "Soulcalibur (Dreamcast)",
-      "price": 44.95,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/m1/42/__/c10420p1332125674/i6911432162.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/soulcalibur-dreamcast-1332125674",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1334988630",
       "title": "LEGO Botanicals Tulip Bouquet",
       "price": 45.0,
@@ -3383,18 +3371,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Informática"
-    },
-    {
-      "id": "1320595558",
-      "title": "Consola Retro Sega Mega Drive Arcade",
-      "price": 31.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lu/8y/__/c10420p1320595558/i6843581602.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/consola-retro-sega-mega-drive-arcade-1320595558",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
     },
     {
       "id": "1278283999",
@@ -7921,6 +7897,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 660,
-  "actualizado": "2026-12-22T18:01:34"
+  "total": 658,
+  "actualizado": "2026-12-22T18:31:32"
 }
