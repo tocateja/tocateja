@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1337085951",
+      "title": "Volante consolas Indeca Powerdrive GTR",
+      "price": 99.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/2e/__/c10420p1337085951/i6939349180.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/volante-consolas-indeca-powerdrive-gtr-1337085951",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1271436046",
       "title": "Samsung Galaxy Z Fold 7",
       "price": 850.0,
@@ -7813,6 +7825,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 651,
-  "actualizado": "2026-12-22T12:01:32"
+  "total": 652,
+  "actualizado": "2026-12-22T12:31:32"
 }
