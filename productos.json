@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1337277295",
+      "title": "Xiaomi Watch 2 Pro Negro",
+      "price": 79.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/6h/__/c10420p1337277295/i6941389406.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/xiaomi-watch-2-pro-negro-1337277295",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Móviles y Smartwatches"
+    },
+    {
       "id": "1337269313",
       "title": "Iphone Air Battery Magsafe Precintado",
       "price": 59.0,
@@ -7909,6 +7921,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 659,
-  "actualizado": "2026-12-22T17:31:34"
+  "total": 660,
+  "actualizado": "2026-12-22T18:01:34"
 }
