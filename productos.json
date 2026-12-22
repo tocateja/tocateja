@@ -1,6 +1,30 @@
 {
   "productos": [
     {
+      "id": "1329073291",
+      "title": "iPod Nano 16GB Azul",
+      "price": 79.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lz/an/__/c10420p1329073291/i6892744068.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/ipod-nano-16gb-azul-1329073291",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1337105094",
+      "title": "Consola PS4 Pro 1TB",
+      "price": 165.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/2s/__/c10420p1337105094/i6939564382.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/consola-ps4-pro-1tb-1337105094",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1337085951",
       "title": "Volante consolas Indeca Powerdrive GTR",
       "price": 99.95,
@@ -1628,18 +1652,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lu/pw/__/c10420p1321387022/i6849911894.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/mascara-led-facial-jocca-beauty-precintado-1321387022",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
-      "id": "1329073291",
-      "title": "iPod Nano 16GB Azul",
-      "price": 79.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lz/an/__/c10420p1329073291/i6892744068.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/ipod-nano-16gb-azul-1329073291",
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
@@ -7825,6 +7837,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 652,
-  "actualizado": "2026-12-22T12:31:32"
+  "total": 653,
+  "actualizado": "2026-12-22T13:01:33"
 }
