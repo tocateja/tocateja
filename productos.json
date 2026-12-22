@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1337152532",
+      "title": "Samsung Galaxy S26 Ultra",
+      "price": 799.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/3t/__/c10420p1337152532/i6940114021.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/samsung-galaxy-s26-ultra-1337152532",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Móviles y Smartwatches"
+    },
+    {
       "id": "1275434322",
       "title": "Cazadora Moto Cordura Mujer Dainese",
       "price": 115.0,
@@ -5521,18 +5533,6 @@
       "category": "Otros"
     },
     {
-      "id": "1308686569",
-      "title": "Aro de Luz Hama LED 17cm",
-      "price": 13.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ln/5p/__/c10420p1308686569/i6770892000.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/aro-de-luz-hama-led-17cm-1308686569",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1199407298",
       "title": "Juego Lego Marvel Vengadores PSVita Precintado",
       "price": 16.5,
@@ -7862,5 +7862,5 @@
     }
   ],
   "total": 655,
-  "actualizado": "2026-12-22T13:31:33"
+  "actualizado": "2026-12-22T14:01:34"
 }
