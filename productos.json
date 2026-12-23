@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1337466445",
+      "title": "Cámara Reflex Digital Sony A 6000 + Extras",
+      "price": 499.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/aj/__/c10420p1337466445/i6942449180.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/camara-reflex-digital-sony-a-6000---extras-1337466445",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Foto y Vídeo"
+    },
+    {
       "id": "1337277295",
       "title": "Xiaomi Watch 2 Pro Negro",
       "price": 79.95,
@@ -7825,6 +7837,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 652,
-  "actualizado": "2026-12-23T11:31:32"
+  "total": 653,
+  "actualizado": "2026-12-23T12:01:42"
 }
