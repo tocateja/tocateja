@@ -1405,18 +1405,6 @@
       "category": "Libros, Cómics y Revistas"
     },
     {
-      "id": "1302321791",
-      "title": "Samsung Galaxy Watch 6 Precintado",
-      "price": 119.0,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/lj/d9/__/c10420p1302321791/i6731115197.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/samsung-galaxy-watch-6-precintado-1302321791",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Móviles y Smartwatches"
-    },
-    {
       "id": "1333249116",
       "title": "Mario Kart World - Nintendo Switch 2 Precintado",
       "price": 65.0,
@@ -7873,6 +7861,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 656,
-  "actualizado": "2026-12-22T20:01:33"
+  "total": 655,
+  "actualizado": "2026-12-23T02:01:34"
 }
