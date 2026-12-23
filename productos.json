@@ -181,18 +181,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1337085951",
-      "title": "Volante consolas Indeca Powerdrive GTR",
-      "price": 99.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m4/2e/__/c10420p1337085951/i6939349180.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/volante-consolas-indeca-powerdrive-gtr-1337085951",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1271436046",
       "title": "Samsung Galaxy Z Fold 7",
       "price": 850.0,
@@ -227,18 +215,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1336838119",
-      "title": "Póster Harley Quinn - Escuadrón Suicida",
-      "price": 5.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m3/x2/__/c10420p1336838119/i6937415708.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/poster-harley-quinn-escuadron-suicida-1336838119",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1336833360",
@@ -7813,6 +7789,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 651,
-  "actualizado": "2026-12-23T13:31:42"
+  "total": 649,
+  "actualizado": "2026-12-23T14:01:36"
 }
