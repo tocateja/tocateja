@@ -289,18 +289,6 @@
       "category": "Informática"
     },
     {
-      "id": "1336749840",
-      "title": "Teclado Gamer Corsair K70 Core TKL",
-      "price": 55.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m3/v6/__/c10420p1336749840/i6936917145.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/teclado-gamer-corsair-k70-core-tkl-1336749840",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Informática"
-    },
-    {
       "id": "1315589801",
       "title": "Juego de Llaves de Carraca Puma",
       "price": 39.95,
@@ -7753,6 +7741,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 646,
-  "actualizado": "2026-12-23T18:31:41"
+  "total": 645,
+  "actualizado": "2026-12-23T19:01:39"
 }
