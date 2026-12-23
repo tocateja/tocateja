@@ -253,18 +253,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1336832630",
-      "title": "The Legend of Zelda: Ocarina of Time Switch 2",
-      "price": 54.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m3/wy/__/c10420p1336832630/i6937382618.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/the-legend-of-zelda-ocarina-of-time-switch-2-1336832630",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1336826241",
       "title": "Portátil Asus Zenbook 14",
       "price": 849.0,
@@ -7837,6 +7825,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 653,
-  "actualizado": "2026-12-23T12:01:42"
+  "total": 652,
+  "actualizado": "2026-12-23T12:31:40"
 }
