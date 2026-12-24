@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1336833360",
+      "title": "The Legend of Zelda: Tears of the Kingdom Switch 2",
+      "price": 54.95,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m3/wz/__/c10420p1336833360/i6937387024.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1337563052",
       "title": "Disco Duro Externo SSD Samsung 2TB",
       "price": 249.0,
@@ -215,18 +227,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Música e Instrumentos"
-    },
-    {
-      "id": "1336833360",
-      "title": "The Legend of Zelda: Tears of the Kingdom Switch 2",
-      "price": 54.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m3/wz/__/c10420p1336833360/i6937387024.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/the-legend-of-zelda-tears-of-the-kingdom-switch-2-1336833360",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
     },
     {
       "id": "1336826241",
@@ -7730,5 +7730,5 @@
     }
   ],
   "total": 644,
-  "actualizado": "2026-12-24T10:31:32"
+  "actualizado": "2026-12-24T11:01:37"
 }
