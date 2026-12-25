@@ -349,18 +349,6 @@
       "category": "Libros, Cómics y Revistas"
     },
     {
-      "id": "1230178247",
-      "title": "Programa Fiestas San Fermín 2025 Pamplona",
-      "price": 2.5,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/kc/ez/__/c10420p1230178247/i6290644009.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/programa-fiestas-san-fermin-2025-pamplona-1230178247",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Antigüedades y Coleccionismo"
-    },
-    {
       "id": "1166584224",
       "title": "Comic Saga Marvel El reinado del Diablo Compendio",
       "price": 8.95,
@@ -7681,6 +7669,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 640,
-  "actualizado": "2026-12-25T19:31:36"
+  "total": 639,
+  "actualizado": "2026-12-25T20:01:27"
 }
