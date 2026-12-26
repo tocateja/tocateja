@@ -1,6 +1,90 @@
 {
   "productos": [
     {
+      "id": "1338232699",
+      "title": "Vinilo Psychocandy - The Jesus and Mary Chain",
+      "price": 15.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qy/__/c10420p1338232699/i6946458516.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-psychocandy-the-jesus-and-mary-chain-1338232699",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338225588",
+      "title": "Vinilo Supertramp - Crisis? What Crisis?",
+      "price": 6.0,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qt/__/c10420p1338225588/i6946426867.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-supertramp-crisis-what-crisis-1338225588",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338216305",
+      "title": "Vinilo Supertramp - Even In The Quietest Moments",
+      "price": 8.0,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qm/__/c10420p1338216305/i6946386260.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-supertramp-even-in-the-quietest-moments-1338216305",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338230327",
+      "title": "Vinilo Santana (Álbum Debut)",
+      "price": 7.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qx/__/c10420p1338230327/i6946448029.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-santana-album-debut-1338230327",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338227791",
+      "title": "Vinilo Santana - Amigos",
+      "price": 6.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qv/__/c10420p1338227791/i6946437017.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-santana-amigos-1338227791",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338213612",
+      "title": "Vinilo Who's Next - The Who",
+      "price": 25.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/qk/__/c10420p1338213612/i6946374837.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-who-s-next-the-who-1338213612",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
+      "id": "1338167484",
+      "title": "Vinilo New Order - Power, Corruption & Lies",
+      "price": 25.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m4/pk/__/c10420p1338167484/i6946174376.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/vinilo-new-order-power-corruption-lies-1338167484",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Música e Instrumentos"
+    },
+    {
       "id": "1273256104",
       "title": "Funda Lenovo A estrenar",
       "price": 6.5,
@@ -1955,18 +2039,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Móviles y Smartwatches"
-    },
-    {
-      "id": "1325643940",
-      "title": "Reloj de Sobremesa Estilo Vintage",
-      "price": 19.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lx/95/__/c10420p1325643940/i6873612000.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/reloj-de-sobremesa-estilo-vintage-1325643940",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Joyería y Complementos"
     },
     {
       "id": "1277283557",
@@ -5149,18 +5221,6 @@
       "category": "Herramientas"
     },
     {
-      "id": "1229591082",
-      "title": "FIFA 23 PS5 Precintado",
-      "price": 10.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kc/2e/__/c10420p1229591082/i6286220158.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/fifa-23-ps5-precintado-1229591082",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1313314409",
       "title": "Teclado Plegable Bluetooth con Touchpad",
       "price": 39.0,
@@ -5171,18 +5231,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Informática"
-    },
-    {
-      "id": "1313067337",
-      "title": "Cartas Tarot Encuentra Tu Magia",
-      "price": 12.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lp/rl/__/c10420p1313067337/i6797367738.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/cartas-tarot-encuentra-tu-magia-1313067337",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1312942775",
@@ -6925,18 +6973,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1116604222",
-      "title": "PROGRAMA FIESTAS SAN FERMIN 1987",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ig/sp/__/c10420p1116604222/i5518450771.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/programa-fiestas-san-fermin-1987-1116604222",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Antigüedades y Coleccionismo"
-    },
-    {
       "id": "1116605045",
       "title": "PROGRAMA FIESTAS SAN FERMIN 1981",
       "price": 6.5,
@@ -7139,18 +7175,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Gaming"
-    },
-    {
-      "id": "1278237850",
-      "title": "El Rey León Trilogía DVD",
-      "price": 19.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/l5/12/__/c10420p1278237850/i6595570185.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/el-rey-leon-trilogia-dvd-1278237850",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Libros, Cómics y Revistas"
     },
     {
       "id": "1278224073",
@@ -7669,6 +7693,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 639,
-  "actualizado": "2026-12-26T08:01:36"
+  "total": 641,
+  "actualizado": "2026-12-26T14:01:38"
 }
