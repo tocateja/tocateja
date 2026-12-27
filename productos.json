@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1247584297",
+      "title": "Juego Xbox One Paw Patrol: On a Roll!",
+      "price": 12.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/km/s2/__/c10420p1247584297/i6402198555.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/juego-xbox-one-paw-patrol-on-a-roll-1247584297",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1240693325",
       "title": "VHS Tarzán Disney Los Clásicos Español",
       "price": 14.95,
@@ -6829,18 +6841,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1247584297",
-      "title": "Juego Xbox One Paw Patrol: On a Roll!",
-      "price": 12.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/km/s2/__/c10420p1247584297/i6402198555.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/juego-xbox-one-paw-patrol-on-a-roll-1247584297",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1219612288",
       "title": "Eye Toy Play 3 PS2",
       "price": 2.5,
@@ -7694,5 +7694,5 @@
     }
   ],
   "total": 641,
-  "actualizado": "2026-12-27T08:01:39"
+  "actualizado": "2026-12-27T14:01:39"
 }
