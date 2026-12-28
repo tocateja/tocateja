@@ -1,6 +1,30 @@
 {
   "productos": [
     {
+      "id": "1338793693",
+      "title": "Set de Pintura 3D Madnesstoys",
+      "price": 15.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/2z/__/c10420p1338793693/i6949135320.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/set-de-pintura-3d-madnesstoys-1338793693",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1332889364",
+      "title": "Figura Colección Star Wars Obi-Wan Kenobi",
+      "price": 349.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kg/__/c10420p1332889364/i6915009821.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccion-star-wars-obi-wan-kenobi-1332889364",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
       "id": "1247584297",
       "title": "Juego Xbox One Paw Patrol: On a Roll!",
       "price": 12.0,
@@ -1259,18 +1283,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Libros, Cómics y Revistas"
-    },
-    {
-      "id": "1332889364",
-      "title": "Figura Colección Star Wars Obi-Wan Kenobi",
-      "price": 349.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/kg/__/c10420p1332889364/i6915009821.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-coleccion-star-wars-obi-wan-kenobi-1332889364",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1332884762",
@@ -7693,6 +7705,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 641,
-  "actualizado": "2026-12-28T10:31:37"
+  "total": 642,
+  "actualizado": "2026-12-28T11:01:37"
 }
