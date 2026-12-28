@@ -4213,18 +4213,6 @@
       "category": "Otros"
     },
     {
-      "id": "1315164857",
-      "title": "Apple Magic Mouse",
-      "price": 36.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/0j/__/c10420p1315164857/i6808628273.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/apple-magic-mouse-1315164857",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1274734184",
       "title": "Cámara Reflex Analógica Nikon F50 + Objetivo 28-80",
       "price": 34.0,
@@ -7657,6 +7645,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 638,
-  "actualizado": "2026-12-28T19:01:27"
+  "total": 637,
+  "actualizado": "2026-12-28T19:31:27"
 }
