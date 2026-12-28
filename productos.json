@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1338929580",
+      "title": "Super Mario 3D World + Bowser's Fury Switch",
+      "price": 44.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/5w/__/c10420p1338929580/i6949888244.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/super-mario-3d-world---bowser-s-fury-switch-1338929580",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1148380051",
       "title": "Foco Led A estrenar",
       "price": 3.5,
@@ -7141,18 +7153,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1293308588",
-      "title": "Hogwarts Legacy PS4",
-      "price": 16.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/le/03/__/c10420p1293308588/i6688604173.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/hogwarts-legacy-ps4-1293308588",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1278224073",
       "title": "Juego Nintendo 64 F1 World Grand Prix",
       "price": 9.5,
@@ -7670,5 +7670,5 @@
     }
   ],
   "total": 639,
-  "actualizado": "2026-12-28T16:31:26"
+  "actualizado": "2026-12-28T17:01:28"
 }
