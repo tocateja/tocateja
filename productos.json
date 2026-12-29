@@ -1,6 +1,30 @@
 {
   "productos": [
     {
+      "id": "1339151418",
+      "title": "Bicicleta de Montaña Cadete B-Pro Sport",
+      "price": 129.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/an/__/c10420p1339151418/i6951043631.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/bicicleta-de-montana-cadete-b-pro-sport-1339151418",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Deporte"
+    },
+    {
+      "id": "1339148018",
+      "title": "Bicicleta de Montaña Rockrider 340",
+      "price": 129.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/al/__/c10420p1339148018/i6951025132.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/bicicleta-de-montana-rockrider-340-1339148018",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Deporte"
+    },
+    {
       "id": "1240515126",
       "title": "Silla de ruedas infantil Invacare Action 3",
       "price": 89.0,
@@ -7645,6 +7669,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 637,
-  "actualizado": "2026-12-29T10:31:26"
+  "total": 639,
+  "actualizado": "2026-12-29T11:01:29"
 }
