@@ -1861,18 +1861,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1332129344",
-      "title": "NBA 2K21 (PlayStation 4)",
-      "price": 5.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/45/__/c10420p1332129344/i6911448832.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/nba-2k21-playstation-4-1332129344",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1323860464",
       "title": "Piratas del Caribe: En el fin del mundo Wii",
       "price": 3.5,
@@ -7645,6 +7633,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 637,
-  "actualizado": "2026-12-29T12:31:27"
+  "total": 636,
+  "actualizado": "2026-12-29T13:01:26"
 }
