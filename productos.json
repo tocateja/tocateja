@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1339287212",
+      "title": "Google Pixel 11",
+      "price": 575.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/dk/__/c10420p1339287212/i6951733406.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/google-pixel-11-1339287212",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Móviles y Smartwatches"
+    },
+    {
       "id": "1247584297",
       "title": "Juego Xbox One Paw Patrol: On a Roll!",
       "price": 12.0,
@@ -7633,6 +7645,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 636,
-  "actualizado": "2026-12-29T17:01:26"
+  "total": 637,
+  "actualizado": "2026-12-29T17:31:27"
 }
