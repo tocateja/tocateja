@@ -1,6 +1,150 @@
 {
   "productos": [
     {
+      "id": "1302916874",
+      "title": "Consola Nintendo 2DS",
+      "price": 75.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lj/q1/__/c10420p1302916874/i6736413849.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/consola-nintendo-2ds-1302916874",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
+      "id": "1312941845",
+      "title": "Alicate y llave de anillo M8-M10",
+      "price": 51.5,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lp/ow/__/c10420p1312941845/i6796657112.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/alicate-y-llave-de-anillo-m8-m10-1312941845",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Joyería y Complementos"
+    },
+    {
+      "id": "1267275106",
+      "title": "Secador Dyson Airwrap",
+      "price": 175.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ky/i3/__/c10420p1267275106/i6527449292.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/secador-dyson-airwrap-rosa-y-plateado-1267275106",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1285535543",
+      "title": "Reloj Automático Tissot Seastar 2000 Powermatic 80",
+      "price": 699.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/l9/dh/__/c10420p1285535543/i6639193664.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/reloj-automatico-tissot-seastar-2000-1285535543",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Joyería y Complementos"
+    },
+    {
+      "id": "1332884762",
+      "title": "Figura Coleccionable Princesa Leia Star Wars",
+      "price": 599.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m1/kc/__/c10420p1332884762/i6914984248.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/figura-coleccionable-princesa-leia-star-wars-1332884762",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1265339544",
+      "title": "Robot Cocina Cecotec Ironmix 1500W",
+      "price": 119.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/kx/cm/__/c10420p1265339544/i6516117950.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/robot-cocina-cecotec-ironmix-1500w-1265339544",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1129788357",
+      "title": "WOK DE 7 CAPAS ICOOK",
+      "price": 107.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/io/na/__/c10420p1129788357/i5626412504.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/wok-de-7-capas-icook-1129788357",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Electrodomésticos"
+    },
+    {
+      "id": "1236946431",
+      "title": "Butaca Christie rosa terciopelo",
+      "price": 199.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/kg/g1/__/c10420p1236946431/i6359523533.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/butaca-christie-rosa-terciopelo-1236946431",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1209966482",
+      "title": "Arenero Autolimpiable Petsafe Scoopfree A estrenar",
+      "price": 121.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/k0/ds/__/c10420p1209966482/i6161253500.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/arenero-autolimpiable-petsafe-scoopfree-nuevo-1209966482",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Juguetes"
+    },
+    {
+      "id": "1260228733",
+      "title": "DVD Ernst Lubitsch en Berlín Coleccionista",
+      "price": 24.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ku/b2/__/c10420p1260228733/i6484459394.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/dvd-ernst-lubitsch-en-berlin-coleccionista-1260228733",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1339501959",
+      "title": "Tijeras Profesionales Jaguar Solingen 5.5",
+      "price": 39.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/i6/__/c10420p1339501959/i6952868590.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/tijeras-profesionales-jaguar-solingen-5-5-1339501959",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
+      "id": "1339499592",
+      "title": "Pareja de Remates para Barandilla Águilas",
+      "price": 95.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/m5/i4/__/c10420p1339499592/i6952850885.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/pareja-de-remates-para-barandilla-aguilas-1339499592",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1339497082",
       "title": "Andador y Carrito de la Compra Carlett",
       "price": 49.95,
@@ -1105,18 +1249,6 @@
       "category": "Hogar"
     },
     {
-      "id": "1129788357",
-      "title": "WOK DE 7 CAPAS ICOOK",
-      "price": 107.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/io/na/__/c10420p1129788357/i5626412504.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/wok-de-7-capas-icook-1129788357",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Electrodomésticos"
-    },
-    {
       "id": "1255572179",
       "title": "Espumador Leche Nespresso Negro",
       "price": 32.95,
@@ -1127,18 +1259,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Moda"
-    },
-    {
-      "id": "1265339544",
-      "title": "Robot Cocina Cecotec Ironmix 1500W",
-      "price": 119.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kx/cm/__/c10420p1265339544/i6516117950.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/robot-cocina-cecotec-ironmix-1500w-1265339544",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1255227118",
@@ -1405,18 +1525,6 @@
       "category": "TV y Audio"
     },
     {
-      "id": "1285535543",
-      "title": "Reloj Automático Tissot Seastar 2000 Powermatic 80",
-      "price": 699.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/l9/dh/__/c10420p1285535543/i6639193664.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/reloj-automatico-tissot-seastar-2000-1285535543",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Joyería y Complementos"
-    },
-    {
       "id": "1275138364",
       "title": "Reloj Pulsera Michael Kors",
       "price": 105.0,
@@ -1475,18 +1583,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Libros, Cómics y Revistas"
-    },
-    {
-      "id": "1332884762",
-      "title": "Figura Coleccionable Princesa Leia Star Wars",
-      "price": 599.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/m1/kc/__/c10420p1332884762/i6914984248.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/figura-coleccionable-princesa-leia-star-wars-1332884762",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1318519930",
@@ -1559,18 +1655,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Móviles y Smartwatches"
-    },
-    {
-      "id": "1267275106",
-      "title": "Secador Dyson Airwrap",
-      "price": 175.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ky/i3/__/c10420p1267275106/i6527449292.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/secador-dyson-airwrap-rosa-y-plateado-1267275106",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
     },
     {
       "id": "1271772553",
@@ -3119,18 +3203,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1209966482",
-      "title": "Arenero Autolimpiable Petsafe Scoopfree A estrenar",
-      "price": 121.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/k0/ds/__/c10420p1209966482/i6161253500.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/arenero-autolimpiable-petsafe-scoopfree-nuevo-1209966482",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Juguetes"
     },
     {
       "id": "1322432037",
@@ -4909,18 +4981,6 @@
       "category": "Informática"
     },
     {
-      "id": "1236946431",
-      "title": "Butaca Christie rosa terciopelo",
-      "price": 295.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kg/g1/__/c10420p1236946431/i6359523533.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/butaca-christie-rosa-terciopelo-1236946431",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
-    },
-    {
       "id": "1116609622",
       "title": "PROGRAMA FIESTAS SAN FERMIN 1992",
       "price": 4.5,
@@ -5795,18 +5855,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Electrodomésticos"
-    },
-    {
-      "id": "1302916874",
-      "title": "Consola Nintendo 2DS",
-      "price": 75.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lj/q1/__/c10420p1302916874/i6736413849.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/consola-nintendo-2ds-1302916874",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
     },
     {
       "id": "1302896026",
@@ -7309,18 +7357,6 @@
       "category": "Música e Instrumentos"
     },
     {
-      "id": "1260228733",
-      "title": "DVD Ernst Lubitsch en Berlín Coleccionista",
-      "price": 26.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ku/b2/__/c10420p1260228733/i6484459394.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/dvd-ernst-lubitsch-en-berlin-coleccionista-1260228733",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1259556349",
       "title": "Cómic Vengadores encubiertos integral",
       "price": 11.5,
@@ -7645,6 +7681,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 637,
-  "actualizado": "2026-12-30T11:01:28"
+  "total": 640,
+  "actualizado": "2026-12-30T11:31:26"
 }
