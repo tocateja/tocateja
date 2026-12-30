@@ -1,6 +1,30 @@
 {
   "productos": [
     {
+      "id": "1328388311",
+      "title": "Silla Eléctrica Plegable APEX i-Discover 2",
+      "price": 999.0,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/ly/vy/__/c10420p1328388311/i6889073226.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/silla-electrica-plegable-apex-i-discover-2-1328388311",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Hogar"
+    },
+    {
+      "id": "1315915273",
+      "title": "Jaula para Conejos o Mascotas",
+      "price": 59.95,
+      "currency": "EUR",
+      "status": "available",
+      "image": "https://cdn.wallapop.com/images/10420/lr/gm/__/c10420p1315915273/i6813094969.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/jaula-para-conejos-o-mascotas-1315915273",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Otros"
+    },
+    {
       "id": "1302916874",
       "title": "Consola Nintendo 2DS",
       "price": 75.0,
@@ -15,7 +39,7 @@
     {
       "id": "1312941845",
       "title": "Alicate y llave de anillo M8-M10",
-      "price": 51.5,
+      "price": 44.95,
       "currency": "EUR",
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lp/ow/__/c10420p1312941845/i6796657112.jpg?pictureSize=W640",
@@ -1907,30 +1931,6 @@
       "location": "Pamplona",
       "condition": "",
       "category": "Otros"
-    },
-    {
-      "id": "1315915273",
-      "title": "Jaula para Conejos o Mascotas",
-      "price": 59.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lr/gm/__/c10420p1315915273/i6813094969.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/jaula-para-conejos-o-mascotas-1315915273",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
-      "id": "1328388311",
-      "title": "Silla Eléctrica Plegable APEX i-Discover 2",
-      "price": 999.0,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/ly/vy/__/c10420p1328388311/i6889073226.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/silla-electrica-plegable-apex-i-discover-2-1328388311",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Hogar"
     },
     {
       "id": "1332880711",
@@ -7682,5 +7682,5 @@
     }
   ],
   "total": 640,
-  "actualizado": "2026-12-30T11:31:26"
+  "actualizado": "2026-12-30T12:01:30"
 }
