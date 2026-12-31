@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1253400698",
+      "title": "Juego Nintendo 64 Off Road Challenge",
+      "price": 14.5,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/kq/8q/__/c10420p1253400698/i6441168781.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/juego-n64-off-road-challenge-1253400698",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Gaming"
+    },
+    {
       "id": "1339848796",
       "title": "Mechero Zippo 555th Fighter Sq. Triple Nickel",
       "price": 49.95,
@@ -7105,18 +7117,6 @@
       "category": "Gaming"
     },
     {
-      "id": "1253400698",
-      "title": "Juego Nintendo 64 Off Road Challenge",
-      "price": 14.5,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/kq/8q/__/c10420p1253400698/i6441168781.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/juego-n64-off-road-challenge-1253400698",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Gaming"
-    },
-    {
       "id": "1276882760",
       "title": "Barra de sonido Xiaomi",
       "price": 52.95,
@@ -7598,5 +7598,5 @@
     }
   ],
   "total": 633,
-  "actualizado": "2026-12-31T15:31:27"
+  "actualizado": "2026-12-31T16:01:27"
 }
