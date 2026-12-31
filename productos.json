@@ -625,18 +625,6 @@
       "category": "Música e Instrumentos"
     },
     {
-      "id": "1273256104",
-      "title": "Funda Lenovo A estrenar",
-      "price": 6.5,
-      "currency": "EUR",
-      "status": "reserved",
-      "image": "https://cdn.wallapop.com/images/10420/l2/2a/__/c10420p1273256104/i6565386198.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/funda-lenovo-tab-a-estrenar-1273256104",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Otros"
-    },
-    {
       "id": "1336833360",
       "title": "The Legend of Zelda: Tears of the Kingdom Switch 2",
       "price": 54.95,
@@ -7597,6 +7585,6 @@
       "category": "Móviles y Smartwatches"
     }
   ],
-  "total": 633,
-  "actualizado": "2026-12-31T17:01:29"
+  "total": 632,
+  "actualizado": "2026-12-31T17:31:27"
 }
