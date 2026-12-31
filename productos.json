@@ -1,6 +1,18 @@
 {
   "productos": [
     {
+      "id": "1321511853",
+      "title": "Blu-ray Los Goonies",
+      "price": 9.95,
+      "currency": "EUR",
+      "status": "reserved",
+      "image": "https://cdn.wallapop.com/images/10420/lu/sl/__/c10420p1321511853/i6850610848.jpg?pictureSize=W640",
+      "url": "https://es.wallapop.com/item/blu-ray-los-goonies-1321511853",
+      "location": "Pamplona",
+      "condition": "",
+      "category": "Libros, Cómics y Revistas"
+    },
+    {
       "id": "1328388311",
       "title": "Silla Eléctrica Plegable APEX i-Discover 2",
       "price": 999.0,
@@ -3260,18 +3272,6 @@
       "status": "available",
       "image": "https://cdn.wallapop.com/images/10420/lu/sl/__/c10420p1321512550/i6850613973.jpg?pictureSize=W640",
       "url": "https://es.wallapop.com/item/blu-ray-invasion-u-s-a-chuck-norris-1321512550",
-      "location": "Pamplona",
-      "condition": "",
-      "category": "Libros, Cómics y Revistas"
-    },
-    {
-      "id": "1321511853",
-      "title": "Blu-ray Los Goonies",
-      "price": 9.95,
-      "currency": "EUR",
-      "status": "available",
-      "image": "https://cdn.wallapop.com/images/10420/lu/sl/__/c10420p1321511853/i6850610848.jpg?pictureSize=W640",
-      "url": "https://es.wallapop.com/item/blu-ray-los-goonies-1321511853",
       "location": "Pamplona",
       "condition": "",
       "category": "Libros, Cómics y Revistas"
@@ -7586,5 +7586,5 @@
     }
   ],
   "total": 632,
-  "actualizado": "2026-12-31T08:01:31"
+  "actualizado": "2026-12-31T10:01:29"
 }
